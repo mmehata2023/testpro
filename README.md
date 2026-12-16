@@ -1,4 +1,3 @@
-# testpro
-## Editing the File
+# Test Project Assignment 
 
-Its a markdown file in this repository!
+In this repo, I have done some Coursera assignment.
